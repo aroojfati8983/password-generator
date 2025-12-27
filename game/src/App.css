@@ -1,0 +1,157 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgba(238, 59, 223, 0.281);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+.Pass{
+   background-color: white; 
+ text-align: center;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+.Heading{
+   color: #333;
+    font-size:3rem;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    margin-bottom: 30px;
+}
+.password-part{
+    display: flex;
+    gap: 5px;
+    margin-bottom: 30px;
+    align-items: center;
+    justify-content: center;
+}
+.Name{
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #555;
+}
+.input{
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    font-size: 1.1rem;
+    width: 300px;
+    transition: all 0.3s;
+}
+.input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.button {
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.copy-btn {
+    background: #667eea;
+    color: white;
+}
+
+.copy-btn:hover {
+    background: #5a67d8;
+    transform: translateY(-2px);
+}
+.length-part {
+    margin: 30px 0;
+    padding: 20px;
+    background: #f7f7f7;
+    border-radius: 15px;
+}
+.name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #333;
+    display: block;
+    margin-bottom: 15px;
+}
+.length{
+     width: 50%;
+    height: 10px;
+    border-radius: 5px;
+    background: #ddd; 
+}
+.checkbox-part{
+display: grid;
+   
+    gap: 5px;
+    margin: 30px 0;
+}
+.checkbox{
+display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+   
+}
+.box {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #667eea;
+}
+
+.number {
+    font-size: 1.1rem;
+    color: #555;
+    cursor: pointer;
+    font-weight: bold;
+}
+.generate-btn {
+    background: #48bb78;
+    color: white;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    width: 70%;
+}
+
+.generate-btn:hover {
+    background: #38a169;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(56, 161, 105, 0.3);
+}
+@media (max-width: 768px) {
+    .Pass {
+        padding: 25px;
+    }
+    
+    .Heading {
+        font-size: 2rem;
+    }
+    
+    .password-part {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .input {
+        width: 100%;
+    }
+    
+    .options-part {
+        grid-template-columns: 1fr;
+    }
+}
